@@ -1,0 +1,42 @@
+.op {
+  color: black;
+  font-weight: bolder;
+  font-size: 25px;
+  text-align: center;
+}
+.def,
+.ap {
+  color: rgb(218, 77, 77);
+  font-size: 20px;
+  text-align: center;
+  margin-top: 20px;
+}
+.operators {
+  font-size: 18px;
+  color: rgb(44, 43, 43);
+  text-align: center;
+  margin-top: 20px;
+}
+.co {
+  color: rgb(218, 77, 77);
+  font-size: 20px;
+  text-align: center;
+  margin-top: 20px;
+}
+ul li {
+  text-align: center;
+  list-style: none;
+  margin-top: 10px;
+}
+.lo {
+  color: rgb(218, 77, 77);
+  font-size: 20px;
+  text-align: center;
+  margin-top: 20px;
+}
+.cs {
+  color: rgb(218, 77, 77);
+  font-size: 20px;
+  text-align: center;
+  margin-top: 20px;
+}
